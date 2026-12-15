@@ -13,13 +13,13 @@ Each `.gir` file is a namespace that lives next to the ones it includes.
 
 Giran has no dependencies and runs on the JVM and on
 [Jolt](https://jolt-lang.net/) alike, so it uses no Java beyond
-what both have. It started as the parser of [Tapi](https://github.com/ronniedroid/Tapi)'s
+what both have. It started as the parser of [Tapi](https://github.com/binary-carrots/Tapi)'s
 binding generator.
 
 ## Use
 
 ```clojure
-{:deps {giran/giran {:git/url "https://github.com/ronniedroid/giran" :git/sha "..."}}}
+{:deps {giran/giran {:git/url "https://github.com/binary-carrots/Giran.git" :git/sha "..."}}}
 ```
 
 ```clojure
