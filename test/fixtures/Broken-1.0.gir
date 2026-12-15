@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<repository version="1.2" xmlns="http://www.gtk.org/introspection/core/1.0">
+  <include name="Missing" version="9.0"/>
+  <namespace name="Broken" version="1.0"/>
+</repository>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<repository version="1.2" xmlns="http://www.gtk.org/introspection/core/1.0" xmlns:c="http://www.gtk.org/introspection/c/1.0" xmlns:glib="http://www.gtk.org/introspection/glib/1.0">
+  <include name="Base" version="1.0"/>
+  <namespace name="Ui" version="1.0">
+    <interface name="Accessible" c:type="UiAccessible">
+      <prerequisite name="Base.Named"/>
+      <property name="role" writable="1"><type name="Role"/></property>
+    </interface>
+    <class name="Widget" parent="Base.Object" abstract="1" c:type="UiWidget">
+      <implements name="Accessible"/>
+      <property name="visible" writable="1"><type name="gboolean"/></property>
+      <!-- redeclared: the nearest wins -->
+      <property name="name" writable="0"><type name="utf8"/></property>
+    </class>
+    <class name="Box" parent="Widget" c:type="UiBox">
+      <property name="orientation" writable="1"><type name="Orientation"/></property>
+    </class>
+    <class name="Button" parent="Widget" c:type="UiButton">
+      <glib:signal name="clicked"><return-value><type name="none"/></return-value></glib:signal>
+    </class>
+    <enumeration name="Orientation" c:type="UiOrientation">
+      <member name="horizontal" value="0" glib:nick="horizontal"/>
+      <member name="vertical" value="1" glib:nick="vertical"/>
+    </enumeration>
+    <enumeration name="Role" c:type="UiRole">
+      <member name="button" value="0" glib:nick="button"/>
+    </enumeration>
+  </namespace>
+</repository>
